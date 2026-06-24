@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Engineering Projects - Electronics, IT, Mechanical, School</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+    
+    * {
+        font-family: 'Poppins', sans-serif;
+        scroll-behavior: smooth;
+    }
+    
+    .gradient-bg {
+        background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #3b82f6 100%);
+    }
+    
+    .card-hover {
+        transition: all 0.3s ease;
+    }
+    
+    .card-hover:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 20px 40px rgba(59, 130, 246, 0.3);
+    }
+    
+    .nav-link {
+        position: relative;
+        transition: color 0.3s ease;
+    }
+    
+    .nav-link::after {
+        content: '';
+        position: absolute;
+        width: 0;
+        height: 2px;
+        bottom: -4px;
+        left: 0;
+        background: #3b82f6;
+        transition: width 0.3s ease;
+    }
+    
+    .nav-link:hover::after {
+        width: 100%;
+    }
+    
+    .animate-fade-in {
+        animation: fadeIn 0.8s ease-in;
+    }
+    
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .glass-effect {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+</style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+    <!-- Navigation -->
+    <nav class="gradient-bg text-white sticky top-0 z-50 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 md:h-20">
+                <div class="flex items-center space-x-3">
+                    <i class="fas fa-microchip text-2xl md:text-3xl text-blue-300"></i>
+                    <h1 class="text-xl md:text-2xl font-bold">Engineering Projects</h1>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="nav-link font-medium">Home</a>
+                    <a href="#electronics" class="nav-link font-medium">Electronics</a>
+                    <a href="#it" class="nav-link font-medium">IT</a>
+                    <a href="#mechanical" class="nav-link font-medium">Mechanical</a>
+                    <a href="#school" class="nav-link font-medium">School</a>
+                    <a href="#contact" class="nav-link font-medium">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 px-4 pb-4">
+            <a href="#home" class="block py-2 hover:text-blue-300 transition">Home</a>
+            <a href="#electronics" class="block py-2 hover:text-blue-300 transition">Electronics</a>
+            <a href="#it" class="block py-2 hover:text-blue-300 transition">IT</a>
+            <a href="#mechanical" class="block py-2 hover:text-blue-300 transition">Mechanical</a>
+            <a href="#school" class="block py-2 hover:text-blue-300 transition">School</a>
+            <a href="#contact" class="block py-2 hover:text-blue-300 transition">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+            <div class="grid md:grid-cols-2 gap-8 items-center animate-fade-in">
+                <div>
+                    <h2 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                        Innovative <span class="text-blue-300">Engineering</span> Solutions
+                    </h2>
+                    <p class="text-lg md:text-xl text-blue-100 mb-8 leading-relaxed">
+                        We specialize in custom engineering projects for Electronics, IT, Mechanical, and School domains. Expert guidance, quality implementation, and timely delivery.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="#contact" class="bg-white text-blue-700 px-8 py-3 rounded-lg font-semibold text-center hover:bg-blue-50 transition shadow-lg">
+                            Get Started <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                        <a href="tel:9940619469" class="glass-effect px-8 py-3 rounded-lg font-semibold text-center hover:bg-white/20 transition">
+                            <i class="fas fa-phone mr-2"></i> Call Now
+                        </a>
+                    </div>
+                <div class="hidden md:block">
+                    <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=800&auto=format&fit=crop" 
+                         alt="Engineering Projects" 
+                         class="rounded-2xl shadow-2xl w-full h-auto">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Bar -->
+    <section class="bg-white py-8 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
+                <div class="p-4">
+                    <i class="fas fa-award text-3xl text-blue-600 mb-2"></i>
+                    <h4 class="font-semibold text-slate-900">Quality Work</h4>
+                </div>
+                <div class="p-4">
+                    <i class="fas fa-clock text-3xl text-blue-600 mb-2"></i>
+                    <h4 class="font-semibold text-slate-900">On-Time Delivery</h4>
+                </div>
+                <div class="p-4">
+                    <i class="fas fa-headset text-3xl text-blue-600 mb-2"></i>
+                    <h4 class="font-semibold text-slate-900">24/7 Support</h4>
+                </div>
+                <div class="p-4">
+                    <i class="fas fa-users text-3xl text-blue-600 mb-2"></i>
+                    <h4 class="font-semibold text-slate-900">Expert Team</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Electronics Projects -->
+    <section id="electronics" class="py-16 md:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-blue-600 font-semibold text-sm uppercase tracking-wider">Our Services</span>
+                <h2 class="text-3xl md:text-5xl font-bold mt-2 mb-4">Electronics Projects</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">AR/VR, IoT, Embedded Systems, PCB Design, Robotics, and Automation projects using Arduino, Raspberry Pi, ESP32 & more</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://images.unsplash.com/photo-1562408590-e32931084e23?w=600&auto=format&fit=crop" 
+                         alt="IoT Projects" 
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <i class="fas fa-wifi text-blue-600 text-xl mr-3"></i>
+                            <h3 class="text-xl font-bold">IoT & Home Automation</h3>
+                        </div>
+                        <p class="text-slate-600 mb-4">Smart home systems, industrial IoT, sensor networks, cloud integration with AWS/Azure</p>
+                        <ul class="text-sm text-slate-600 space-y-1">
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>ESP32 / ESP8266 Projects</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Mobile App Integration</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Real-time Monitoring</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://images.unsplash.com/photo-1553406830-ef2513450d76?w=600&auto=format&fit=crop" 
+                         alt="Robotics" 
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <i class="fas fa-robot text-blue-600 text-xl mr-3"></i>
+                            <h3 class="text-xl font-bold">Robotics & AI</h3>
+                        </div>
+                        <p class="text-slate-600 mb-4">Line follower, obstacle avoidance, gesture control, drones, and AI-powered robots</p>
+                        <ul class="text-sm text-slate-600 space-y-1">
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Arduino / Raspberry Pi</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Computer Vision Projects</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>ML Integration</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?w=600&auto=format&fit=crop" 
+                         alt="Embedded Systems" 
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <i class="fas fa-microchip text-blue-600 text-xl mr-3"></i>
+                            <h3 class="text-xl font-bold">Embedded Systems</h3>
+                        </div>
+                        <p class="text-slate-600 mb-4">ARM, PIC, 8051 microcontroller projects with PCB design and fabrication</p>
+                        <ul class="text-sm text-slate-600 space-y-1">
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Custom PCB Design</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Sensor Integration</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Power Electronics</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IT Projects -->
+    <section id="it" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-blue-600 font-semibold text-sm uppercase tracking-wider">Our Services</span>
+                <h2 class="text-3xl md:text-5xl font-bold mt-2 mb-4">IT & Software Projects</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Web Development, Mobile Apps, Machine Learning, Data Science, and Cloud Computing projects</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&auto=format&fit=crop" 
+                         alt="Web Development" 
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <i class="fas fa-code text-blue-600 text-xl mr-3"></i>
+                            <h3 class="text-xl font-bold">Web Development</h3>
+                        </div>
+                        <p class="text-slate-600 mb-4">Full-stack web applications using React, Node.js, Python, PHP & modern frameworks</p>
+                        <ul class="text-sm text-slate-600 space-y-1">
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>E-commerce Platforms</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>REST API Development</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Database Design</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&auto=format&fit=crop" 
+                         alt="Mobile Apps" 
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <i class="fas fa-mobile-alt text-blue-600 text-xl mr-3"></i>
+                            <h3 class="text-xl font-bold">Mobile Apps</h3>
+                        </div>
+                        <p class="text-slate-600 mb-4">Native and cross-platform mobile apps for Android & iOS using Flutter, React Native</p>
+                        <ul class="text-sm text-slate-600 space-y-1">
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Flutter Development</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Firebase Integration</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Play Store Deployment</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-slate-50 rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=600&auto=format&fit=crop" 
+                         alt="AI & ML" 
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <i class="fas fa-brain text-blue-600 text-xl mr-3"></i>
+                            <h3 class="text-xl font-bold">AI & Machine Learning</h3>
+                        </div>
+                        <p class="text-slate-600 mb-4">Deep learning, computer vision, NLP, and data science projects with Python</p>
+                        <ul class="text-sm text-slate-600 space-y-1">
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>TensorFlow / PyTorch</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Data Analysis</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Model Deployment</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mechanical Projects -->
+    <section id="mechanical" class="py-16 md:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-blue-600 font-semibold text-sm uppercase tracking-wider">Our Services</span>
+                <h2 class="text-3xl md:text-5xl font-bold mt-2 mb-4">Mechanical Projects</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">CAD Design, 3D Printing, Automation, Thermal Systems, and Manufacturing projects</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&auto=format&fit=crop" 
+                         alt="CAD Design" 
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <i class="fas fa-drafting-compass text-blue-600 text-xl mr-3"></i>
+                            <h3 class="text-xl font-bold">CAD & 3D Modeling</h3>
+                        </div>
+                        <p class="text-slate-600 mb-4">SolidWorks, AutoCAD, CATIA designs with FEA analysis and simulation</p>
+                        <ul class="text-sm text-slate-600 space-y-1">
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>3D Part & Assembly Design</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>FEA & Simulation</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Technical Drawings</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://images.unsplash.com/photo-1565608087341-404b25492fee?w=600&auto=format&fit=crop" 
+                         alt="Automation" 
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <i class="fas fa-cogs text-blue-600 text-xl mr-3"></i>
+                            <h3 class="text-xl font-bold">Automation Systems</h3>
+                        </div>
+                        <p class="text-slate-600 mb-4">PLC, SCADA, pneumatic & hydraulic systems, industrial automation</p>
+                        <ul class="text-sm text-slate-600 space-y-1">
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>PLC Programming</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>HMI Development</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Process Control</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl overflow-hidden shadow-lg card-hover">
+                    <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?w=600&auto=format&fit=crop" 
+                         alt="3D Printing" 
+                         class="w-full h-56 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-3">
+                            <i class="fas fa-cube text-blue-600 text-xl mr-3"></i>
+                            <h3 class="text-xl font-bold">3D Printing & Manufacturing</h3>
+                        </div>
+                        <p class="text-slate-600 mb-4">Rapid prototyping, CNC machining, and additive manufacturing solutions</p>
+                        <ul class="text-sm text-slate-600 space-y-1">
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Prototype Development</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Material Selection</li>
+                            <li><i class="fas fa-check text-blue-500 mr-2"></i>Quality Testing</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- School Projects -->
+    <section id="school" class="py-16 md:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-blue-600 font-semibold text-sm uppercase tracking-wider">Our Services</span>
+                <h2 class="text-3xl md:text-5xl font-bold mt-2 mb-4">School Projects</h2>
+                <p class="text-slate-600 max-w-2xl mx-auto">Science exhibitions, working models, and innovative projects for school students</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl p-6 text-center card-hover shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=400&auto=format&fit=crop" 
+                         alt="Science Models" 
+                         class="w-full h-40 object-cover rounded-lg mb-4">
+                    <i class="fas fa-flask text-3xl text-blue-600 mb-3"></i>
+                    <h3 class="text-lg font-bold mb-2">Science Working Models</h3>
+                    <p class="text-sm text-slate-600">Physics, Chemistry, Biology projects</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-purple-50 to-purple-100 rounded-2xl p-6 text-center card-hover shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=400&auto=format&fit=crop" 
+                         alt="Mini Robots" 
+                         class="w-full h-40 object-cover rounded-lg mb-4">
+                    <i class="fas fa-robot text-3xl text-purple-600 mb-3"></i>
+                    <h3 class="text-lg font-bold mb-2">Mini Robotics</h3>
+                    <p class="text-sm text-slate-600">Simple robots for beginners</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-green-50 to-green-100 rounded-2xl p-6 text-center card-hover shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1473968512647-3e44734ab0e9?w=400&auto=format&fit=crop" 
+                         alt="Solar Projects" 
+                         class="w-full h-40 object-cover rounded-lg mb-4">
+                    <i class="fas fa-solar-panel text-3xl text-green-600 mb-3"></i>
+                    <h3 class="text-lg font-bold mb-2">Solar & Eco Projects</h3>
+                    <p class="text-sm text-slate-600">Renewable energy models</p>
+                </div>
+
+                <div class="bg-gradient-to-br from-orange-50 to-orange-100 rounded-2xl p-6 text-center card-hover shadow-lg">
+                    <img src="https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?w=400&auto=format&fit=crop" 
+                         alt="Innovation" 
+                         class="w-full h-40 object-cover rounded-lg mb-4">
+                    <i class="fas fa-lightbulb text-3xl text-orange-600 mb-3"></i>
+                    <h3 class="text-lg font-bold mb-2">Innovation Projects</h3>
+                    <p class="text-sm text-slate-600">Creative engineering solutions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 md:py-24 gradient-bg text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-blue-300 font-semibold text-sm uppercase tracking-wider">Get In Touch</span>
+                <h2 class="text-3xl md:text-5xl font-bold mt-2 mb-4">Contact Us</h2>
+                <p class="text-blue-100 max-w-2xl mx-auto">Ready to start your engineering project? Reach out to us today!</p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="glass-effect rounded-2xl p-8 text-center card-hover">
+                    <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-phone text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Call Us</h3>
+                    <a href="tel:9940619469" class="text-lg hover:text-blue-300 transition">
+                        9940619469
+                    </a>
+                    <p class="text-sm text-blue-200 mt-2">Click to call</p>
+                </div>
+
+                <div class="glass-effect rounded-2xl p-8 text-center card-hover">
+                    <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-envelope text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Email Us</h3>
+                    <a href="mailto:engineeringprojects92@gmail.com" class="text-sm md:text-base hover:text-blue-300 transition break-all">
+                        engineeringprojects92@gmail.com
+                    </a>
+                    <p class="text-sm text-blue-200 mt-2">Click to mail</p>
+                </div>
+
+                <div class="glass-effect rounded-2xl p-8 text-center card-hover md:col-span-2 lg:col-span-1">
+                    <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-map-marker-alt text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Visit Us</h3>
+                    <p class="text-sm mb-4 leading-relaxed">
+                        A J Block, A J Block, 1-69, 5th St,<br>
+                        AH Block, AI Block, Anna Nagar,<br>
+                        Chennai, Tamil Nadu 6000102
+                    </p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=A+J+Block+1-69+5th+St+AH+Block+AI+Block+Anna+Nagar+Chennai+Tamil+Nadu+6000102" 
+                       target="_blank"
+                       class="inline-block bg-white text-blue-700 px-6 py-2 rounded-lg font-semibold hover:bg-blue-50 transition">
+                        <i class="fas fa-map-marked-alt mr-2"></i>Click to Location
+                    </a>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="mt-12 max-w-3xl mx-auto glass-effect rounded-2xl p-6 md:p-10">
+                <h3 class="text-2xl font-bold mb-6 text-center">Send Us a Message</h3>
+                <form id="contact-form" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block mb-2 font-medium">Your Name</label>
+                            <input type="text" required 
+                                   class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 focus:border-blue-300 focus:outline-none text-white placeholder-blue-200"
+                                   placeholder="John Doe">
+                        </div>
+                        <div>
+                            <label class="block mb-2 font-medium">Phone Number</label>
+                            <input type="tel" required 
+                                   class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 focus:border-blue-300 focus:outline-none text-white placeholder-blue-200"
+                                   placeholder="9876543210">
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium">Email Address</label>
+                        <input type="email" required 
+                               class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 focus:border-blue-300 focus:outline-none text-white placeholder-blue-200"
+                               placeholder="john@example.com">
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium">Project Type</label>
+                        <select class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 focus:border-blue-300 focus:outline-none text-white">
+                            <option value="" class="text-slate-800">Select Project Type</option>
+                            <option value="electronics" class="text-slate-800">Electronics</option>
+                            <option value="it" class="text-slate-800">IT & Software</option>
+                            <option value="mechanical" class="text-slate-800">Mechanical</option>
+                            <option value="school" class="text-slate-800">School Project</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block mb-2 font-medium">Project Details</label>
+                        <textarea rows="4" required 
+                                  class="w-full px-4 py-3 rounded-lg bg-white/10 border border-white/20 focus:border-blue-300 focus:outline-none text-white placeholder-blue-200 resize-none"
+                                  placeholder="Tell us about your project requirements..."></textarea>
+                    </div>
+                    <button type="submit" 
+                            class="w-full bg-white text-blue-700 px-8 py-4 rounded-lg font-bold hover:bg-blue-50 transition shadow-lg">
+                        Submit Inquiry <i class="fas fa-paper-plane ml-2"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-900 text-slate-300 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <i class="fas fa-microchip text-2xl text-blue-500"></i>
+                        <h3 class="text-xl font-bold text-white">Engineering Projects</h3>
+                    </div>
+                    <p class="text-sm">Your trusted partner for innovative engineering solutions across Electronics, IT, Mechanical, and Academic domains.</p>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#electronics" class="hover:text-blue-400 transition">Electronics</a></li>
+                        <li><a href="#it" class="hover:text-blue-400 transition">IT Projects</a></li>
+                        <li><a href="#mechanical" class="hover:text-blue-400 transition">Mechanical</a></li>
+                        <li><a href="#school" class="hover:text-blue-400 transition">School Projects</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Services</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li>Project Guidance</li>
+                        <li>Implementation</li>
+                        <li>Documentation</li>
+                        <li>Presentation Support</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Contact</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><i class="fas fa-phone mr-2 text-blue-500"></i><a href="tel:9940619469" class="hover:text-blue-400">9940619469</a></li>
+                        <li class="break-all"><i class="fas fa-envelope mr-2 text-blue-500"></i><a href="mailto:engineeringprojects92@gmail.com" class="hover:text-blue-400">engineeringprojects92@gmail.com</a></li>
+                        <li><i class="fas fa-map-marker-alt mr-2 text-blue-500"></i>Anna Nagar, Chennai</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-6 text-center text-sm">
+                <p>&copy; 2024 Engineering Projects. All rights reserved. | Designed for Excellence</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Contact form submission
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Thank you for your inquiry! We will contact you soon at 9940619469 or via email.');
+            e.target.reset();
+        });
+
+        // Smooth scroll with offset for sticky header
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    const headerOffset = 80;
+                    const elementPosition = target.getBoundingClientRect().top;
+                    const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+                    
+                    window.scrollTo({
+                        top: offsetPosition,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+<script>(function(){document.addEventListener("click",function(e){var a=e.target.closest("[data-product-id]");if(!a)return;e.preventDefault();var pid=a.getAttribute("data-product-id");if(pid)parent.postMessage({type:"ecto-artifact-link-click",productId:pid},"*")})})();</script>
+</body>
+</html>
